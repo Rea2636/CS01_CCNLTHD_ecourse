@@ -73,6 +73,13 @@ TEMPLATES = [
     },
 ]
 
+import cloudinary.api
+cloudinary.config(
+  	cloud_name = "ztktpvjv",
+  	api_key = "832214627398723",
+  	api_secret = "LUwll21IZ7Edit3WuSpNhg-L8dM"
+)
+
 WSGI_APPLICATION = 'ecourseapis.wsgi.application'
 
 
